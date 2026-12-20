@@ -20,3 +20,8 @@
 - 상권 좌표: 서울 열린데이터광장, 「서울시 상권분석서비스(영역-상권)」 OA-15560 셰이프파일의 속성표.
 - 서울 열린데이터광장 데이터는 출처를 밝히고 이용 가능(이용허락범위 제한 없음).
 - 대학 좌표: © OpenStreetMap contributors, Nominatim 검색 결과. Open Database License (ODbL 1.0) — `seoul_universities.csv`는 ODbL로 배포. 홍익대학교는 정문 앞 버스정류장 좌표.
+
+## 노트북
+- `ai_math_final.ipynb`: 데이터 불러오기 → 방법 A(분기 더미 회귀, 정규방정식·촐레스키 직접 구현) / 방법 B(선형 추세 제거 + DFT 직접 구현) → 손 검산·라이브러리 검산 → 실험 E1~E7.
+- Colab에서 열기: https://colab.research.google.com/github/nonactress/ai_math/blob/main/ai_math_final.ipynb
+- `figures/`: 노트북이 저장한 그림.
